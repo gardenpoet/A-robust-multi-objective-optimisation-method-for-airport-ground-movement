@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<project default="create_run_jar" name="Create Runnable Jar for Project AirportOperations with libraries in sub-folder">
+    <!--this file was created by Eclipse Runnable JAR Export Wizard-->
+    <!--ANT 1.7 is required                                        -->
+    <target name="create_run_jar">
+        <jar destfile="c:/sb/airportoperations/FuzzyExperiments_bothqpptw.jar">
+            <manifest>
+                <attribute name="Main-Class" value="qpptwfuzzy.Tests"/>
+                <attribute name="Class-Path" value=". Fuzzy_lib/jgraph.jar Fuzzy_lib/jgrapht-jdk1.6.jar Fuzzy_lib/jersey-client.jar Fuzzy_lib/jersey-common.jar Fuzzy_lib/javax.ws.rs-api-2.0.jar Fuzzy_lib/asm-all-repackaged-2.2.0-b14.jar Fuzzy_lib/cglib-2.2.0-b14.jar Fuzzy_lib/guava-14.0.1.jar Fuzzy_lib/hk2-api-2.2.0-b14.jar Fuzzy_lib/hk2-locator-2.2.0-b14.jar Fuzzy_lib/hk2-utils-2.2.0-b14.jar Fuzzy_lib/javax.annotation-api-1.2.jar Fuzzy_lib/javax.inject-2.2.0-b14.jar Fuzzy_lib/javax.servlet-api-3.0.1.jar Fuzzy_lib/jaxb-api-2.2.7.jar Fuzzy_lib/org.osgi.core-4.2.0.jar Fuzzy_lib/osgi-resource-locator-1.0.1.jar Fuzzy_lib/persistence-api-1.0.jar Fuzzy_lib/validation-api-1.1.0.Final.jar Fuzzy_lib/httpclient-4.2.1.jar Fuzzy_lib/httpcore-4.2.1.jar Fuzzy_lib/commons-logging-1.1.1.jar Fuzzy_lib/json-lib-2.4-jdk15.jar Fuzzy_lib/commons-beanutils-1.8.3.jar Fuzzy_lib/commons-collections-3.2.1.jar Fuzzy_lib/ezmorph-1.0.6.jar Fuzzy_lib/commons-lang-2.6.jar Fuzzy_lib/jcommon-1.0.20.jar Fuzzy_lib/jfreechart-1.0.16.jar Fuzzy_lib/JavaAPIforKml.jar Fuzzy_lib/jaxb-api.jar Fuzzy_lib/jaxb-core.jar Fuzzy_lib/jaxb-impl.jar Fuzzy_lib/jaxb-xjc.jar Fuzzy_lib/jaxb-jxc.jar Fuzzy_lib/ant.jar Fuzzy_lib/osmosis-core-0.43.1.jar Fuzzy_lib/osmosis-xml-0.43.1.jar Fuzzy_lib/commons-compress-1.4.1.jar Fuzzy_lib/osmosis-apidb-0.43.1.jar Fuzzy_lib/osmosis-areafilter-0.43.1.jar Fuzzy_lib/osmosis-dataset-0.43.1.jar Fuzzy_lib/osmosis-extract-0.43.1.jar Fuzzy_lib/osmosis-hstore-jdbc-0.43.1.jar Fuzzy_lib/osmosis-osm-binary-0.43.1.jar Fuzzy_lib/osmosis-pbf-0.43.1.jar Fuzzy_lib/osmosis-pbf2-0.43.1.jar Fuzzy_lib/osmosis-pgsimple-0.43.1.jar Fuzzy_lib/osmosis-pgsnapshot-0.43.1.jar Fuzzy_lib/osmosis-replication-0.43.1.jar Fuzzy_lib/osmosis-replication-http-0.43.1.jar Fuzzy_lib/osmosis-set-0.43.1.jar Fuzzy_lib/osmosis-tagfilter-0.43.1.jar Fuzzy_lib/osmosis-tagtransform-0.43.1.jar Fuzzy_lib/jcoord-1.0.jar Fuzzy_lib/jgraphx.jar Fuzzy_lib/pcj.jar Fuzzy_lib/jeep.jar"/>
+            </manifest>
+            <fileset dir="C:/sb/svn/AirportOperations/bin"/>
+            <fileset dir="C:/sb/svn/SBUtils/bin"/>
+        </jar>
+        <jar destfile="c:/sb/airportoperations/CrispTests.jar">
+            <manifest>
+                <attribute name="Main-Class" value="qpptw.Tests"/>
+                <attribute name="Class-Path" value=". Fuzzy_lib/jgraph.jar Fuzzy_lib/jgrapht-jdk1.6.jar Fuzzy_lib/jersey-client.jar Fuzzy_lib/jersey-common.jar Fuzzy_lib/javax.ws.rs-api-2.0.jar Fuzzy_lib/asm-all-repackaged-2.2.0-b14.jar Fuzzy_lib/cglib-2.2.0-b14.jar Fuzzy_lib/guava-14.0.1.jar Fuzzy_lib/hk2-api-2.2.0-b14.jar Fuzzy_lib/hk2-locator-2.2.0-b14.jar Fuzzy_lib/hk2-utils-2.2.0-b14.jar Fuzzy_lib/javax.annotation-api-1.2.jar Fuzzy_lib/javax.inject-2.2.0-b14.jar Fuzzy_lib/javax.servlet-api-3.0.1.jar Fuzzy_lib/jaxb-api-2.2.7.jar Fuzzy_lib/org.osgi.core-4.2.0.jar Fuzzy_lib/osgi-resource-locator-1.0.1.jar Fuzzy_lib/persistence-api-1.0.jar Fuzzy_lib/validation-api-1.1.0.Final.jar Fuzzy_lib/httpclient-4.2.1.jar Fuzzy_lib/httpcore-4.2.1.jar Fuzzy_lib/commons-logging-1.1.1.jar Fuzzy_lib/json-lib-2.4-jdk15.jar Fuzzy_lib/commons-beanutils-1.8.3.jar Fuzzy_lib/commons-collections-3.2.1.jar Fuzzy_lib/ezmorph-1.0.6.jar Fuzzy_lib/commons-lang-2.6.jar Fuzzy_lib/jcommon-1.0.20.jar Fuzzy_lib/jfreechart-1.0.16.jar Fuzzy_lib/JavaAPIforKml.jar Fuzzy_lib/jaxb-api.jar Fuzzy_lib/jaxb-core.jar Fuzzy_lib/jaxb-impl.jar Fuzzy_lib/jaxb-xjc.jar Fuzzy_lib/jaxb-jxc.jar Fuzzy_lib/ant.jar Fuzzy_lib/osmosis-core-0.43.1.jar Fuzzy_lib/osmosis-xml-0.43.1.jar Fuzzy_lib/commons-compress-1.4.1.jar Fuzzy_lib/osmosis-apidb-0.43.1.jar Fuzzy_lib/osmosis-areafilter-0.43.1.jar Fuzzy_lib/osmosis-dataset-0.43.1.jar Fuzzy_lib/osmosis-extract-0.43.1.jar Fuzzy_lib/osmosis-hstore-jdbc-0.43.1.jar Fuzzy_lib/osmosis-osm-binary-0.43.1.jar Fuzzy_lib/osmosis-pbf-0.43.1.jar Fuzzy_lib/osmosis-pbf2-0.43.1.jar Fuzzy_lib/osmosis-pgsimple-0.43.1.jar Fuzzy_lib/osmosis-pgsnapshot-0.43.1.jar Fuzzy_lib/osmosis-replication-0.43.1.jar Fuzzy_lib/osmosis-replication-http-0.43.1.jar Fuzzy_lib/osmosis-set-0.43.1.jar Fuzzy_lib/osmosis-tagfilter-0.43.1.jar Fuzzy_lib/osmosis-tagtransform-0.43.1.jar Fuzzy_lib/jcoord-1.0.jar Fuzzy_lib/jgraphx.jar Fuzzy_lib/pcj.jar Fuzzy_lib/jeep.jar"/>
+            </manifest>
+            <fileset dir="C:/sb/svn/AirportOperations/bin"/>
+            <fileset dir="C:/sb/svn/SBUtils/bin"/>
+        </jar>
+        <delete dir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <mkdir dir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/jgrapht-0.8.3/lib/jgraph.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/jgrapht-0.8.3/jgrapht-jdk1.6.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/jaxrs-ri/lib/jersey-client.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/jaxrs-ri/lib/jersey-common.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/jaxrs-ri/api/javax.ws.rs-api-2.0.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/jaxrs-ri/ext/asm-all-repackaged-2.2.0-b14.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/jaxrs-ri/ext/cglib-2.2.0-b14.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/jaxrs-ri/ext/guava-14.0.1.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/jaxrs-ri/ext/hk2-api-2.2.0-b14.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/jaxrs-ri/ext/hk2-locator-2.2.0-b14.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/jaxrs-ri/ext/hk2-utils-2.2.0-b14.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/jaxrs-ri/ext/javax.annotation-api-1.2.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/jaxrs-ri/ext/javax.inject-2.2.0-b14.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/jaxrs-ri/ext/javax.servlet-api-3.0.1.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/jaxrs-ri/ext/jaxb-api-2.2.7.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/jaxrs-ri/ext/org.osgi.core-4.2.0.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/jaxrs-ri/ext/osgi-resource-locator-1.0.1.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/jaxrs-ri/ext/persistence-api-1.0.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/jaxrs-ri/ext/validation-api-1.1.0.Final.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/httpcomponents-client-4.2.1-bin/httpcomponents-client-4.2.1/lib/httpclient-4.2.1.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/httpcomponents-client-4.2.1-bin/httpcomponents-client-4.2.1/lib/httpcore-4.2.1.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/httpcomponents-client-4.2.1-bin/httpcomponents-client-4.2.1/lib/commons-logging-1.1.1.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/json-lib-2.4-jdk15.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/apache_commons/commons-beanutils-1.8.3/commons-beanutils-1.8.3.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/apache_commons/commons-collections-3.2.1/commons-collections-3.2.1.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/ezmorph-1.0.6.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/apache_commons/commons-lang-2.6/commons-lang-2.6.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/jfreechart-1.0.16/lib/jcommon-1.0.20.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/jfreechart-1.0.16/lib/jfreechart-1.0.16.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/JavaAPIforKml.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/jaxb-ri-2.2.7/lib/jaxb-api.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/jaxb-ri-2.2.7/lib/jaxb-core.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/jaxb-ri-2.2.7/lib/jaxb-impl.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/jaxb-ri-2.2.7/lib/jaxb-xjc.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/jaxb-ri-2.2.7/lib/jaxb-jxc.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/apache-ant-1.8.2/lib/ant.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/osmosis-latest/lib/default/osmosis-core-0.43.1.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/osmosis-latest/lib/default/osmosis-xml-0.43.1.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/osmosis-latest/lib/default/commons-compress-1.4.1.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/osmosis-latest/lib/default/osmosis-apidb-0.43.1.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/osmosis-latest/lib/default/osmosis-areafilter-0.43.1.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/osmosis-latest/lib/default/osmosis-dataset-0.43.1.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/osmosis-latest/lib/default/osmosis-extract-0.43.1.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/osmosis-latest/lib/default/osmosis-hstore-jdbc-0.43.1.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/osmosis-latest/lib/default/osmosis-osm-binary-0.43.1.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/osmosis-latest/lib/default/osmosis-pbf-0.43.1.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/osmosis-latest/lib/default/osmosis-pbf2-0.43.1.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/osmosis-latest/lib/default/osmosis-pgsimple-0.43.1.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/osmosis-latest/lib/default/osmosis-pgsnapshot-0.43.1.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/osmosis-latest/lib/default/osmosis-replication-0.43.1.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/osmosis-latest/lib/default/osmosis-replication-http-0.43.1.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/osmosis-latest/lib/default/osmosis-set-0.43.1.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/osmosis-latest/lib/default/osmosis-tagfilter-0.43.1.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/osmosis-latest/lib/default/osmosis-tagtransform-0.43.1.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/jcoord-1.0.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/jgraphx/lib/jgraphx.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+        <copy file="C:/sb/SharedLibs/pcj.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+    	<copy file="C:/sb/svn/AirportOperations/lib/jeep.jar" todir="c:/sb/airportoperations/Fuzzy_lib"/>
+    </target>
+</project>

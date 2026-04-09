@@ -1,0 +1,16 @@
+# Ignore experiment results
+MOCCP-results/
+
+# Ignore all JSON files
+*.json
+
+# Ignore large simulation outputs
+*.mat
+
+# PyCharm
+.idea/
+*.iml
+
+# Python
+__pycache__/
+*.pyc

@@ -1,0 +1,66 @@
+#Dataset <- read.table("c:/sb/svn/AirportOperations/EDI_edgeTaxiTimes_20131105-20131112.txt",header=FALSE, sep=",")
+Dataset <- read.table("c:/sb/svn/AirportOperations/MAN_GM_EdgeTaxiTimes.txt",header=FALSE, sep=",")
+
+plot(density(Dataset[which(Dataset$V3=='[E189-G-TAXIWAY NINTERSECTION-N54728471()>NINTERSECTION-TS-S-18()]'),]$V4))
+# -- choose rows for one edge: Dataset[which(Dataset$V3=='[E189-G-TAXIWAY NINTERSECTION-N54728471()>NINTERSECTION-TS-S-18()]'),]
+# -- plot(density(...$V4)) show distribution for that edge's times
+ 
+unique(Dataset$V4)[1:10]
+ -- get the first 10 unique values in Dataset column 4
+ 
+ 
+# loop over a set of values 
+for(i in unique(Dataset$V3)[2:10]) {
+	plot(density(Dataset[which(Dataset$V3==i),]$V4))
+}
+
+--- sub(needle,haystack,string,fixed=T/F) (fixed=F means regex, T means plain string matching)
+
+# density plots for edges
+Dataset <- read.table("C:/sb/AirportOperations/MAN_Taxitimes/MAN_EdgeTaxiTimes_20131105_20131112.txt",header=TRUE, sep=",")
+#Dataset <- read.table("C:/sb/AirportOperations/EDI_Taxitimes/EDI_EdgeTaxiTimes_20131105-20131112.txt",header=TRUE, sep=",")
+DatasetNoNan <- na.omit(Dataset)
+# omit rows with 0 or negative times, and times greater than 30 minutes as they're probably erroneous
+DatasetValidTimes <- DatasetNoNan[DatasetNoNan$TimeTakenSeconds > 0, ]
+DatasetValidTimes <- DatasetValidTimes[DatasetValidTimes$TimeTakenSeconds < 1800, ]
+sink("c:/sb/AirportOperations/MAN_Taxitimes/index.txt")
+for(i in unique(DatasetValidTimes$EdgeID)) {
+	subset<-DatasetValidTimes[which(DatasetValidTimes$EdgeID==i),]
+	edgename<-sub("/","_",i,fixed=TRUE)
+	name<-paste("c:/sb/AirportOperations/MAN_Taxitimes/",substr(edgename,1,10),".pdf",sep="")
+	if (nrow(subset) >= 2) {
+		cat(paste(name,subset[1,3],mean(subset$TimeTakenSeconds),median(subset$TimeTakenSeconds),sep=","),"\n")
+		pdf(name)
+		par(mar=c(5,5,4,1)) # parmar adjusts the margin to accommodate bigger font (margin widths are bltr, default 5442)
+		plot(density(subset$TimeTakenSeconds), main=edgename, xlab="Time (s)", cex.lab=2, cex.axis=2, cex.main=2, cex.sub=2) # cex vals increases font size by n times
+		dev.off()
+	} else {
+		cat(paste(name,"No times",sep=","),"\n")
+	}
+}
+sink()
+
+# notes: interesting plots
+#current: 326 (D nr 29),605 (J nr J2),617 (J nr J3)
+#306 (tw D, next to gate 61) - different plots in 3 time periods
+
+
+# all in one
+pdf("c:/sb/AirportOperations/MAN_Taxitimes/all.pdf")
+for(i in unique(DatasetValidTimes$EdgeID)) {
+	subset<-DatasetValidTimes[which(DatasetValidTimes$EdgeID==i),]
+	edgename<-sub("/","_",i,fixed=TRUE)
+	#name<-paste("c:/sb/AirportOperations/MAN_Taxitimes/",substr(edgename,1,10),".pdf",sep="")
+	if (nrow(subset) >= 2) {
+		plot(density(subset$TimeTakenSeconds), main=substr(edgename,1,50))
+	}
+}
+dev.off()
+
+
+write.table(DatasetValidTimes,file="c:/sb/AirportOperations/MAN_TaxiTimes/MAN_EdgeTaxiTimes_20131105_20131112_cleaned.csv", sep=",",col.names=TRUE,quote=FALSE)
+
+###################
+#dividing by dates...
+#GM2KML does this for you!
+#just read in the separate files

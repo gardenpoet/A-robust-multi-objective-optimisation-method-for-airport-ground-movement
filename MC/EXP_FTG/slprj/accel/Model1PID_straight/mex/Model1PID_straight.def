@@ -1,0 +1,4 @@
+LIBRARY ..\..\..\..\Model1PID_straight_acc.mexw64
+EXPORTS
+    mexFunction
+    mexfilerequiredapiversion

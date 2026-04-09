@@ -1,0 +1,4 @@
+#ifndef RTW_HEADER_Model1PID_straight_acc_types_h_
+#define RTW_HEADER_Model1PID_straight_acc_types_h_
+typedef struct P_Model1PID_straight_T_ P_Model1PID_straight_T ;
+#endif
